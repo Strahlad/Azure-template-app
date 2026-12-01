@@ -1,4 +1,4 @@
-# Lan50 Template App
+# Azure Web Service Template App
 
 A plain HTML/CSS starter site for deploying to Azure App Service.
 
